@@ -97,12 +97,6 @@ See `REVIEW.md` (review of the original code), `CHANGELOG.md` (fixes),
 
 
 
-# Intelligent DDoS Detection and Mitigation for SDN
-
-**Group 9**
-
-An intelligent network security system that detects and mitigates Distributed Denial-of-Service (DDoS) attacks in Software-Defined Networks (SDN) using machine learning, automated traffic monitoring, and explainable AI.
-
 **Technologies:** Mininet | Open vSwitch | OpenFlow 1.3 | os-ken | Python | scikit-learn | XGBoost | SHAP | Docker
 
 ---
